@@ -1,0 +1,21 @@
+// Express.js framework 
+// Introduction to Express.js
+
+// express.js ek npm package hai 
+// framework 
+//manage everything from receving the request and giving the response 
+
+// Setting up to basic epresss application 
+ npm install express 
+
+
+  * server ko bbar baar reload or restart na krana pade usake liye ham (npm i nodemon -g)  ko download karate hai  terminal pe run karne ke liye (nodemon express.js ) se run hota hai 
+
+  // Routing 
+  app.get("/About",(req,res)=>{
+    res.send("its my about section ")
+
+})
+
+// Middleware 
+jab bhi server request accept karta hai waha se route ke beech pahuchane tak agar aap us request ko beech me rokte ho and kuch perform karte ho to ye element middleware kahalata hai 
